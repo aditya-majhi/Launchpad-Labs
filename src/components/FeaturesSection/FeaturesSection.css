@@ -1,0 +1,22 @@
+.features-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 90% at 50% 0%, rgba(255, 255, 255, 0.8) 0%, rgba(246, 249, 255, 0) 65%);
+  pointer-events: none;
+}
+
+.feature-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 30px;
+  background: linear-gradient(135deg, rgba(87, 162, 255, 0.55), rgba(188, 214, 255, 0.2));
+  opacity: 0;
+  transition: opacity 200ms ease;
+  z-index: -1;
+}
+
+.feature-card:hover::before {
+  opacity: 1;
+}

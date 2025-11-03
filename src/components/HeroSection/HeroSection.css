@@ -1,0 +1,85 @@
+.company-logo-track {
+  animation: company-logo-scroll 22s linear infinite;
+  will-change: transform;
+}
+
+@keyframes company-logo-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.company-logo-fade {
+  background: linear-gradient(
+    90deg,
+    rgba(244, 247, 255, 1) 0%,
+    rgba(244, 247, 255, 0) 100%
+  );
+  z-index: 1;
+}
+
+@media (max-width: 640px) {
+  .hero-section {
+    padding-top: 2.5rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .hero-inner {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .hero-pill {
+    margin-bottom: 1.5rem;
+    font-size: 0.75rem;
+    padding-inline: 1.25rem;
+    padding-block: 0.6rem;
+  }
+
+  .hero-heading {
+    font-size: 1.7rem;
+    line-height: 1.32;
+  }
+
+  .hero-subtext {
+    margin-top: 1.25rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .hero-trust-text {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+  }
+
+  .hero-calendar {
+    margin-top: 2.25rem;
+    margin-bottom: 2.75rem;
+    max-width: 18rem;
+    border-radius: 16px;
+  }
+
+  .hero-logos-header {
+    padding-top: 1.5rem;
+  }
+
+  .hero-logos {
+    margin-top: 1.5rem;
+  }
+
+  .company-logo-fade {
+    width: 2.5rem;
+  }
+
+  .company-logo-track {
+    gap: 2rem;
+    animation-duration: 16s;
+  }
+
+  .company-logo-track .logo-image {
+    height: 0.9rem;
+  }
+}

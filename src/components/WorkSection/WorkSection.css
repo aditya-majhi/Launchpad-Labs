@@ -1,0 +1,14 @@
+.work-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.work-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .work-scroll > div {
+    gap: 1.25rem;
+  }
+}

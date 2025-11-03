@@ -1,0 +1,30 @@
+.gradient-button {
+  position: relative;
+  padding: 24px 60px;
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(135deg, #0F93FF 0%, #003BB9 100%);
+  border: none;
+  border-radius: 80px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.gradient-button::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(135deg, #9CC6FF 0%, #00D0FF 100%);
+  border-radius: 80px;
+  z-index: -1;
+}
+
+.gradient-button::after {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: linear-gradient(135deg, #0F93FF 0%, #003BB9 100%);
+  border-radius: 78px;
+  z-index: -1;
+}
